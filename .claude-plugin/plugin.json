@@ -1,0 +1,9 @@
+{
+  "name": "chronicle",
+  "version": "0.1.0",
+  "description": "Archives scheduled tasks, sessions, artifacts and ledgers with records for people and agents",
+  "author": {
+    "name": "Chance Snow",
+    "email": "apps@chancesnow.me"
+  }
+}

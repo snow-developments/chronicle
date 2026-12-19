@@ -1,0 +1,14 @@
+{
+  "name": "snow-developments",
+  "owner": {
+    "name": "Chance Snow",
+    "email": "apps@chancesnow.me"
+  },
+  "plugins": [
+    {
+      "name": "chronicle",
+      "source": "./",
+      "description": "Archives scheduled tasks, sessions, artifacts and ledgers with records for people and agents"
+    }
+  ]
+}

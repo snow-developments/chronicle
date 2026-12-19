@@ -1,0 +1,7 @@
+# Build artifacts
+dist/
+skills/*/scripts/chronicle-*
+*.exe
+
+# Raw transcripts are redacted before they are written
+*.raw.jsonl
