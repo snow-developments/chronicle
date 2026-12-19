@@ -1,6 +1,6 @@
 # Chronicle
 
-Chronicle archives scheduled tasks, sessions, artifacts and ledgers across Claude surfaces. It saves a record of each item before removing it, writes Markdown and Claude Sheets for people and JSON, JSONL and CSV for agents, and keeps one index of everything it has archived.
+Archives scheduled tasks, sessions, artifacts, and ledgers across Claude surfaces. It saves a record of each item before removing it, writes Markdown and Claude Sheets for people and JSON, JSONL, and CSV for agents, and keeps one index of everything it archives.
 
 ## Install
 
