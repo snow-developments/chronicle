@@ -131,7 +131,7 @@ When a skill cannot download or run its executable, it stops and tells the user 
 | Repository | Subject | Body |
 | --- | --- | --- |
 | `chronicle` | `Initial commit` | None |
-| `illusion-of-thinking` | `Add "Chronicle" submodule: Tracks and archives agent work with records for people and agents` | Written with the git-guidance skill |
+| `illusion-of-thinking` | `Add "Chronicle" submodule: Tracks and archives agentic work` | Written with the git-guidance skill |
 
 ## Secrets
 
